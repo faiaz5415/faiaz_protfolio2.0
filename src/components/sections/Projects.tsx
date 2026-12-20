@@ -64,11 +64,10 @@ export function Projects() {
 }
 
 function Showcase({ p, n, flip }: { p: Project; n: number; flip: boolean }) {
-  const play = p.links?.find((l) => l.href.includes("play.google"));
   return (
-    <article>
+    <article id={"app-"+p.slug} className="scroll-mt-4">
       <div className="container-page grid items-center gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
-        <Reveal y={40} blur className={flip ? "lg:order-2" : ""}>
+        <Reveal y={40} className={flip ? "lg:order-2" : ""}>
           <Stage p={p} />
         </Reveal>
 
@@ -110,11 +109,9 @@ function Showcase({ p, n, flip }: { p: Project; n: number; flip: boolean }) {
 
           <Reveal delay={0.12} className="mt-9 flex flex-wrap items-center gap-3">
             <Button href={`/projects/${p.slug}`}>Read the case study</Button>
-            {play && (
-              <Button href={play.href} variant="secondary" icon="external" external>
-                Google Play
-              </Button>
-            )}
+            {p.links?.map(link => (
+              <Button key={link.href} href={link.href} variant="secondary" icon="external" external>{link.label}</Button>
+            ))}
           </Reveal>
 
           <Reveal delay={0.16} className="mt-8 flex flex-wrap gap-1.5">
@@ -150,5 +147,5 @@ function Marquee({ images, label, reverse }: { images: { src: string; alt: strin
 function statusTone(status: string) {
   if (status.startsWith("Live")) return { pill: "bg-mint/10 text-mint ring-mint/25", dot: "bg-mint animate-pulse-dot" };
   if (status === "Completed") return { pill: "bg-cyan/10 text-cyan ring-cyan/25", dot: "bg-cyan" };
-  return { pill: "bg-amber-300/10 text-amber-200 ring-amber-300/25", dot: "bg-amber-300" };
+  return { pill: "bg-blue-50 text-blue-900 font-semibold ring-blue-300", dot: "bg-blue-600" };
 }

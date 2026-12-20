@@ -42,7 +42,7 @@ export const projects: Project[] = [
       "Dio"
     ],
     "featured": false,
-    "accent": "#518965",
+    "accent": "#3298f4",
     "images": [],
     "screens": [
       {
@@ -75,7 +75,7 @@ export const projects: Project[] = [
       "RevenueCat"
     ],
     "featured": false,
-    "accent": "#ba713c",
+    "accent": "#eeac55",
     "images": [],
     "screens": [
       {
@@ -99,7 +99,7 @@ export const projects: Project[] = [
       "Firebase"
     ],
     "featured": true,
-    "accent": "#327f73",
+    "accent": "#716cf4",
     "images": [],
     "screens": [
       {
@@ -127,7 +127,7 @@ export const projects: Project[] = [
       "Firebase Auth"
     ],
     "featured": false,
-    "accent": "#7a85ae",
+    "accent": "#36bde7",
     "images": [],
     "screens": [
       {
@@ -151,7 +151,7 @@ export const projects: Project[] = [
       "RxDart"
     ],
     "featured": false,
-    "accent": "#b87967",
+    "accent": "#9b76e4",
     "images": [],
     "screens": [
       {
@@ -164,7 +164,7 @@ export const projects: Project[] = [
   {
     "name": "Kind Pack",
     "slug": "kind-pack",
-    "tagline": "Enterprise operations · In development",
+    "tagline": "Enterprise operations",
     "category": "Enterprise",
     "description": "This platform combines enterprise roles and commerce.",
     "role": "I’m working on Flutter screens for commerce and role-based operations within one app.",
@@ -174,7 +174,7 @@ export const projects: Project[] = [
       "RxDart"
     ],
     "featured": false,
-    "accent": "#799459",
+    "accent": "#2e88eb",
     "images": [],
     "screens": [
       {
@@ -196,7 +196,7 @@ export const projects: Project[] = [
     }
   ],
   "tagline": "Bangla Carambola Companion",
-  "accent": "#195741",
+  "accent": "#0468d7",
   "category": "Personal",
   "images": [],
   "role": "Developer",
@@ -213,7 +213,7 @@ export const projects: Project[] = [
     }
   ],
   "tagline": "MessMate Pro",
-  "accent": "#195741",
+  "accent": "#0468d7",
   "category": "Personal",
   "images": [],
   "role": "Developer",
@@ -230,7 +230,7 @@ export const projects: Project[] = [
     }
   ],
   "tagline": "Football Live Score",
-  "accent": "#195741",
+  "accent": "#0468d7",
   "category": "Personal",
   "images": [],
   "role": "Developer",

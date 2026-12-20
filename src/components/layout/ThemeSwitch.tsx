@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 
 export const THEMES = [
-  { id: "paper", label: "Ivory theme", bg: "#faf6ec", dot: "#195741" },
-  { id: "ink", label: "Sage theme", bg: "#e4edde", dot: "#a2422a" },
+  { id: "paper", label: "Ivory theme", bg: "#faf6ec", dot: "#0468d7" },
+  { id: "ink", label: "Sky theme", bg: "#edf6ff", dot: "#035dc6" },
 ] as const;
 
 type ThemeId = (typeof THEMES)[number]["id"];
@@ -21,7 +21,7 @@ function apply(id: ThemeId) {
   window.dispatchEvent(new CustomEvent("themechange"));
 }
 
-/** Two swatches, ivory and sage. Switching wipes the new theme out in a circle from the click. */
+/** Two swatches, ivory and sky. Switching wipes the new theme out in a circle from the click. */
 export function ThemeSwitch({ className = "" }: { className?: string }) {
   const [theme, setTheme] = useState<ThemeId>("paper");
 

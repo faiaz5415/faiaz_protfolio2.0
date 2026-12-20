@@ -12,8 +12,8 @@ export const profile = {
   "whatsapp": "https://wa.me/8801521759545",
   "github": "https://github.com/faiaz5415",
   "linkedin": "https://www.linkedin.com/in/faiazhasan5/",
-  "photo": "/faiaz-portrait-1024.webp",
-  "photoSquare": "/faiaz-portrait-512.webp",
+  "photo": "/faiaz.png",
+  "photoSquare": "/faiaz.png",
   "cv": {
     "premium": "/Faiaz_Hasan_Resume.pdf"
   },

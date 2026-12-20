@@ -53,7 +53,7 @@ export function Intro() {
       /* storage may be blocked */
     }
     const unlock = setTimeout(release, 9200);
-    const finish = setTimeout(() => setDone(true), 10100);
+    const finish = setTimeout(() => { root.dataset.intro = "skip"; setDone(true); }, 10100);
     return () => {
       clearTimeout(unlock);
       clearTimeout(finish);

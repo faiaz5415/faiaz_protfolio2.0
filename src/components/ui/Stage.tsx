@@ -1,42 +1,21 @@
 import { Phone } from "@/components/ui/Phone";
 import { Tilt } from "@/components/ui/Interactive";
+import { Preview } from "@/components/ui/Preview";
 import type { Project } from "@/content/projects";
 
-/** Responsive product stage: centre phone upright, side phones angled in 3D, a light beam and floor shadow. */
 export function Stage({ p }: { p: Project }) {
-  const s = p.screens!;
-  const [center, left, right] = [s[0], s[1], s[2]];
+  const screen = p.screens?.[0];
+  if (!screen) return null;
   return (
-    <Tilt max={5} className="relative">
-      <div
-        className="relative aspect-[5/4.4] w-full overflow-hidden rounded-[32px] shadow-[0_50px_90px_-45px_rgb(var(--shadow)/.75)]"
-        style={{ background: `radial-gradient(75% 65% at 50% 35%, ${p.accent}55, transparent 72%), var(--stage)` }}
-      >
-        {/* light beam from the top-left */}
-        <div aria-hidden className="absolute -left-[20%] -top-[30%] h-[140%] w-[55%] rotate-[24deg] bg-gradient-to-b from-[#ffffff]/[0.10] via-[#ffffff]/[0.04] to-transparent" />
-        {/* floor */}
-        <div aria-hidden className="absolute inset-x-0 bottom-0 h-[26%] bg-gradient-to-b from-transparent to-black/50" />
-        <div aria-hidden className="absolute bottom-[6%] left-1/2 h-[8%] w-[70%] -translate-x-1/2 rounded-[50%] bg-black/70 blur-xl" />
-
-        <div className="absolute inset-0 [perspective:1400px]">
-          {left && right && <> <div className="absolute bottom-[11%] left-[7%] w-[29%] [transform:rotateY(32deg)_translateZ(-40px)] [transform-origin:right_center]">
-            <div className="[transform:translate3d(calc(var(--tx,0)*-10px),calc(var(--ty,0)*-6px),0)] transition-transform duration-500">
-              <Phone src={left.src} alt={left.alt} sizes="200px" className="relative brightness-[.88]" />
-            </div>
-          </div>
-          <div className="absolute bottom-[11%] right-[7%] w-[29%] [transform:rotateY(-32deg)_translateZ(-40px)] [transform-origin:left_center]">
-            <div className="[transform:translate3d(calc(var(--tx,0)*-10px),calc(var(--ty,0)*-6px),0)] transition-transform duration-500">
-              <Phone src={right.src} alt={right.alt} sizes="200px" className="relative brightness-[.88]" />
-            </div>
-          </div>
-          </>} <div className="absolute bottom-[8%] left-1/2 w-[34%] -translate-x-1/2">
-            <div className="[transform:translate3d(calc(var(--tx,0)*14px),calc(var(--ty,0)*8px),0)] transition-transform duration-500">
-              <Phone src={center.src} alt={center.alt} sizes="(max-width: 768px) 40vw, 240px" className="relative" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </Tilt>
+    <div className="relative isolate overflow-hidden rounded-[32px] border border-white/80 bg-[#e9f4ff] shadow-[0_24px_52px_-32px_rgba(16,79,158,.32)]">
+      <div aria-hidden className="absolute -inset-[15%] blur-[40px]"
+        style={{background: `radial-gradient(ellipse at 74% 25%, ${p.accent}b0, transparent 48%), radial-gradient(ellipse at 12% 85%, #41c6ff99, transparent 52%), linear-gradient(135deg,#fff,#e4eeff 55%,#c3dcff)`}} />
+      <div aria-hidden className="absolute -right-[15%] top-[9%] aspect-square w-[92%] rounded-full border border-white/60 bg-gradient-to-tr from-white/40 to-transparent" />
+      <div aria-hidden className="absolute -left-[22%] top-[42%] aspect-square w-[90%] rounded-full border border-white/70 bg-gradient-to-br from-white/35 to-transparent" />
+      <Tilt max={3} className="relative grid place-items-center py-[7%]">
+        <Phone src={screen.src} alt={screen.alt} sizes="(max-width: 768px) 46vw, 260px" className="relative w-[44%] max-w-[264px]" />
+      </Tilt>
+      <Preview {...screen} />
+    </div>
   );
 }
-

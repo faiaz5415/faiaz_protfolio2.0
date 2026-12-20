@@ -1,3 +1,4 @@
+import { Intro } from "@/components/layout/Intro";
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
 import { SITE_URL, profile } from "@/content/profile";
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#faf6ec" };
 
 // Runs before paint so a saved theme never flashes the default one.
-const themeBoot = `try{var t=localStorage.getItem("theme");if(t==="paper"||t==="ink")document.documentElement.dataset.theme=t;if(sessionStorage.getItem("intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.dataset.intro="skip"}catch(e){}`;
+const themeBoot = `try{var t=localStorage.getItem("theme");if(t==="paper"||t==="ink")document.documentElement.dataset.theme=t;if(location.pathname!=="/"||location.hash||sessionStorage.getItem("intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.dataset.intro="skip"}catch(e){}`;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <Intro />
         {children}
       </body>
     </html>

@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 function statusTone(status: string) {
   if (status.startsWith("Live")) return "bg-mint/10 text-mint ring-mint/25";
   if (status === "Completed") return "bg-cyan/10 text-cyan ring-cyan/25";
-  return "bg-amber-300/10 text-amber-200 ring-amber-300/25";
+  return "bg-blue-50 text-blue-900 font-semibold ring-blue-300";
 }
 
 export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -67,7 +67,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <section className="relative isolate overflow-hidden pb-14 pt-[110px] md:pt-[130px]">
           <Atmosphere variant="hero" />
           <div className="container-page">
-            <Link href="/#projects" className="group mb-10 inline-flex items-center gap-2 rounded-full border border-fg/10 bg-fg/[0.03] py-2 pl-3 pr-4 text-[13.5px] text-muted transition-colors hover:border-fg/25 hover:text-text">
+            <Link href={"/#app-"+p.slug} className="group mb-10 inline-flex items-center gap-2 rounded-full border border-fg/10 bg-fg/[0.03] py-2 pl-3 pr-4 text-[13.5px] text-muted transition-colors hover:border-fg/25 hover:text-text">
               <ArrowLeft size={15} className="transition-transform group-hover:-translate-x-1" /> All projects
             </Link>
 

@@ -81,7 +81,7 @@ export function Contact() {
       <Atmosphere variant="contact" />
       <div className="container-page">
         <div className="text-center">
-          <SectionLabel index="07" label="Contact" className="mb-8 justify-center" />
+          <SectionLabel index="08" label="Contact" className="mb-8 justify-center" />
           <MaskLines
             lines={["Have an app idea?", <span key="b">Let&apos;s <span className="text-shine">build it.</span></span>]}
             className="display-xl mx-auto max-w-[14ch]"

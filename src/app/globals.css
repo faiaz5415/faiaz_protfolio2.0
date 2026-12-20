@@ -12,31 +12,31 @@
   --bg: #faf6ec;
   --bg-2: #eee8dc;
   --surface: #fffdf8;
-  --fg: #202b24;
+  --fg: #1b2635;
   --muted: #5c5448;
   --dim: #675f53;
-  --accent: #195741;
-  --accent-text: #15533d;
+  --accent: #0468d7;
+  --accent-text: #045cbf;
   --on-accent: #ffffff;
-  --accent-2: #ac492c;
-  --accent-3: #f2b632;
+  --accent-2: #008dd5;
+  --accent-3: #41c7ff;
   --ok: #1d7a54;
   --err: #c0281e;
   --stage: #dcd9c7;
   --shadow: 70 50 25;
 }
 [data-theme="ink"] {
-  --bg: #e4edde;
-  --bg-2: #d6e4d1;
-  --surface: #f6faef;
-  --fg: #213429;
-  --muted: #43574b;
-  --dim: #526052;
-  --accent: #a2422a;
-  --accent-text: #903822;
+  --bg: #edf6ff;
+  --bg-2: #dbeefe;
+  --surface: #fafcff;
+  --fg: #182e47;
+  --muted: #43546b;
+  --dim: #506179;
+  --accent: #035dc6;
+  --accent-text: #034fa6;
   --on-accent: #fff;
-  --accent-2: #24634c;
-  --accent-3: #db9628;
+  --accent-2: #007fca;
+  --accent-3: #46bdff;
   --ok: #176446;
   --err: #982327;
   --stage: #d2deca;
@@ -101,7 +101,7 @@
 .anim-enter-scale { animation: enter-scale 1.4s var(--ease-out-expo) both; }
 
 /* ---------- Base ---------- */
-html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+html { scroll-behavior: auto; scroll-padding-top: 96px; }
 body {
   background: var(--bg);
   color: var(--fg);

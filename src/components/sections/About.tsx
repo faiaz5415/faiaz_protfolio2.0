@@ -22,7 +22,7 @@ export function About() {
                   alt="Kh Faiaz Hasan"
                   fill
                   sizes="(max-width: 1024px) 90vw, 440px"
-                  className="object-contain object-bottom [mask-image:linear-gradient(to_bottom,#000_80%,transparent)] [transform:translate3d(calc(var(--tx,0)*10px),calc(var(--ty,0)*6px),0)_scale(1.04)] transition-transform duration-300"
+                  className="object-contain object-bottom pt-4 [mask-image:linear-gradient(to_bottom,#000_80%,transparent)] [transform:translate3d(calc(var(--tx,0)*10px),calc(var(--ty,0)*6px),0)] transition-transform duration-300"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#000000]/75 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-3">
@@ -30,7 +30,7 @@ export function About() {
                     <p className="font-display text-[20px] font-semibold tracking-[-0.02em] text-[#ffffff]">{profile.name}</p>
                     <p className="mt-1 flex items-center gap-1.5 text-[13px] text-[#ffffff]/80"><MapPin size={13} /> {profile.location}</p>
                   </div>
-                  <span className="glass rounded-full px-3 py-1 text-[13px] font-medium text-cyan">BSCS, GCUF</span>
+                  <span className="rounded-full bg-white px-3 py-1 text-[12px] font-semibold text-cyan shrink-0">BSc CSE, DIU</span>
                 </div>
               </div>
             </div>

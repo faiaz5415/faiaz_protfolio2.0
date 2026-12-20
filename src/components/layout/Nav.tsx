@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
@@ -13,6 +14,7 @@ const links = [
   { id: "services", label: "Services" },
   { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },
+  { id: "certificates", label: "Certificates" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -60,11 +62,11 @@ export function Nav({ base = "" }: { base?: string }) {
         }`}
       >
         <Link href={`${base}/#home`} className="group flex items-center gap-2.5" aria-label="Kh Faiaz Hasan, home">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-accent font-display text-[13px] font-extrabold text-on-accent transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:rotate-[360deg]">FH</span>
+          <span className="relative block h-10 w-10 shrink-0 overflow-hidden rounded-full bg-accent font-display text-[13px] font-extrabold text-on-accent transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:rotate-[360deg]"><Image src="/faiaz.png" alt="" fill className="object-cover object-top scale-[1.4] origin-[40%_0%]" sizes="40px" /></span>
           <span className="font-display text-[16px] font-semibold tracking-[-0.03em]">Kh Faiaz Hasan</span>
         </Link>
 
-        <ul className="hidden items-center lg:flex" onMouseLeave={() => setHover(null)}>
+        <ul className="hidden items-center xl:flex" onMouseLeave={() => setHover(null)}>
           {links.map((l) => {
             const on = active === l.id && !base;
             return (
@@ -100,7 +102,7 @@ export function Nav({ base = "" }: { base?: string }) {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className="relative grid h-11 w-11 place-items-center rounded-full border border-line-strong bg-fg/[0.04] lg:hidden"
+            className="relative grid h-11 w-11 place-items-center rounded-full border border-line-strong bg-fg/[0.04] xl:hidden"
           >
             <span className={`absolute h-px w-4 bg-text transition-transform duration-300 ${open ? "rotate-45" : "-translate-y-[4px]"}`} />
             <span className={`absolute h-px w-4 bg-text transition-transform duration-300 ${open ? "-rotate-45" : "translate-y-[4px]"}`} />
@@ -119,7 +121,7 @@ export function Nav({ base = "" }: { base?: string }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.98 }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-            className="glass mx-auto mt-2 max-w-[1240px] overflow-hidden rounded-[28px] lg:hidden"
+            className="glass mx-auto mt-2 max-w-[1240px] overflow-hidden rounded-[28px] xl:hidden"
           >
             <ul className="flex flex-col p-3">
               {links.map((l, i) => (

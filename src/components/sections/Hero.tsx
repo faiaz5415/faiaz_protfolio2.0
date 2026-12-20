@@ -87,7 +87,7 @@ export function Hero() {
                     fill
                     priority
                     sizes="(max-width: 1024px) 60vw, 300px"
-                    className="translate-y-[6%] scale-[1.12] object-cover object-top"
+                    className="translate-y-[3%] scale-[1.04] object-cover object-top"
                   />
                 </div>
               </div>

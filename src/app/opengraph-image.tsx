@@ -16,15 +16,15 @@ export default function OpengraphImage() {
           justifyContent: "center",
           padding: "80px",
           background: "radial-gradient(120% 90% at 80% 0%, #eee8dc 0%, #faf6ec 60%)",
-          color: "#202b24",
+          color: "#1b2635",
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 24, color: "#15533d", letterSpacing: 4 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 24, color: "#045cbf", letterSpacing: 4 }}>
           <div style={{ width: 14, height: 14, borderRadius: 7, background: "#1d7a54" }} /> AVAILABLE FOR REMOTE WORK
         </div>
         <div style={{ fontSize: 88, fontWeight: 700, marginTop: 28, lineHeight: 1.05 }}>Kh Faiaz Hasan</div>
-        <div style={{ fontSize: 40, marginTop: 18, color: "#15533d" }}>Flutter Developer for Android, iOS and AI apps</div>
+        <div style={{ fontSize: 40, marginTop: 18, color: "#045cbf" }}>Flutter Developer for Android, iOS and AI apps</div>
         <div style={{ fontSize: 26, marginTop: 36, color: "#5c5448" }}>Co-founder at SetuOps · Dhaka, Bangladesh</div>
       </div>
     ),

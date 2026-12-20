@@ -1,5 +1,5 @@
 import { Nav } from "@/components/layout/Nav";
-import { Intro } from "@/components/layout/Intro";
+import { Certificates } from "@/components/sections/Certificates";
 import { Ambient } from "@/components/background/Ambient";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
@@ -18,7 +18,6 @@ export default function Home() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-ink-950">
         Skip to content
       </a>
-      <Intro />
       <Ambient />
       <Nav />
       <main id="main">
@@ -30,6 +29,7 @@ export default function Home() {
         <Services />
         <Skills />
         <Experience />
+        <Certificates />
         <Ticker reverse words={["Available for new projects", "Let's build your app"]} />
         <Contact />
       </main>
