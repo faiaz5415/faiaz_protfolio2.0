@@ -36,7 +36,7 @@ export function About() {
             </div>
             {/* floating detail */}
             <div className="glass absolute -right-4 top-10 hidden rounded-2xl px-4 py-3 [transform:translateZ(40px)] sm:block">
-              <p className="font-display text-[28px] font-semibold leading-none tracking-[-0.03em] text-shine">3+</p>
+              <p className="font-display text-[28px] font-semibold leading-none tracking-[-0.03em] text-shine">2+</p>
               <p className="mt-1 text-[11.5px] text-muted">years with Flutter</p>
             </div>
           </Tilt>

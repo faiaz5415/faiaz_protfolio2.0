@@ -99,7 +99,7 @@ export function Hero() {
       <div className="anim-enter container-page relative z-30 pb-8" style={d(0.85)}>
         <div className="glass grid grid-cols-2 gap-y-4 rounded-2xl px-5 py-4 sm:grid-cols-4 sm:px-0">
           {[
-            ["Experience", "3+ years with Flutter"],
+            ["Experience", "2+ years with Flutter"],
             ["Platforms", "Android & iOS"],
             ["Location", "23.81° N, 90.41° E"],
             ["Local time", <LocalTime key="t" />],

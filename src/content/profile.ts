@@ -4,7 +4,7 @@ export const profile = {
   "name": "Kh Faiaz Hasan",
   "title": "Flutter AI Engineer",
   "roles": "Flutter AI Engineer · Co-founder & COO at SetuOps",
-  "heroCopy": "20+ apps. 3+ years with Flutter.\nI ship to the App Store and Google Play.",
+  "heroCopy": "20+ apps. 2+ years with Flutter.\nI ship to the App Store and Google Play.",
   "location": "Dhaka, Bangladesh",
   "availability": "Available for freelance work and new roles",
   "email": "faiazzhasan@gmail.com",
@@ -21,7 +21,7 @@ export const profile = {
 };
 export const about = {
   "paragraphs": [
-    "I’m Faiaz, a Flutter developer based in Dhaka. Over the past three years I’ve worked on more than 20 mobile apps, from property management to food recognition.",
+    "I’m Faiaz, a Flutter developer based in Dhaka. In 2+ years with Flutter, I’ve worked on more than 20 mobile apps, from property management to food recognition.",
     "I work with designers and backend engineers to turn prototypes into apps people can use. I build the screens, connect live data and payments, and take each release through testing and store submission.",
     "I co-founded SetuOps, where I plan releases with clients, coordinate web development and build our mobile app in Flutter."
   ],
