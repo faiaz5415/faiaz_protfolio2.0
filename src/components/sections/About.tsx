@@ -18,11 +18,11 @@ export function About() {
             <div className="ring-light glass relative aspect-[4/5] overflow-hidden rounded-[32px] p-2.5">
               <div className="relative h-full w-full overflow-hidden rounded-[24px] bg-accent">
                                 <Image
-                  src={profile.photo}
+                  src={profile.photo} unoptimized
                   alt="Kh Faiaz Hasan"
                   fill
                   sizes="(max-width: 1024px) 90vw, 440px"
-                  className="object-contain object-bottom pt-4 [mask-image:linear-gradient(to_bottom,#000_80%,transparent)] [transform:translate3d(calc(var(--tx,0)*10px),calc(var(--ty,0)*6px),0)] transition-transform duration-300"
+                  className="object-cover object-top origin-top scale-[1.13] -translate-y-[13%] [mask-image:linear-gradient(to_bottom,#000_80%,transparent)] [transform:translate3d(calc(var(--tx,0)*10px),calc(var(--ty,0)*6px),0)] transition-transform duration-300"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#000000]/75 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-3">

@@ -63,7 +63,7 @@ export function Hero() {
                 ))}
               </p>
             </div>
-            <p className="text-[16px] leading-[1.7] text-muted">{profile.heroCopy}</p>
+            <p className="whitespace-pre-line text-[16px] leading-[1.7] text-muted">{profile.heroCopy}</p>
           </div>
 
           <div className="anim-enter mt-10 flex flex-wrap items-center gap-3" style={d(0.62)}>
@@ -85,9 +85,9 @@ export function Hero() {
                     src={profile.photo}
                     alt="Portrait of Kh Faiaz Hasan, Flutter developer"
                     fill
-                    priority
+                    priority unoptimized
                     sizes="(max-width: 1024px) 60vw, 300px"
-                    className="translate-y-[3%] scale-[1.04] object-cover object-top"
+                    className="origin-top translate-x-[7%] -translate-y-[15%] scale-[1.19] object-cover object-top"
                   />
                 </div>
               </div>

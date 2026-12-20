@@ -4,7 +4,7 @@ export const profile = {
   "name": "Kh Faiaz Hasan",
   "title": "Flutter AI Engineer",
   "roles": "Flutter AI Engineer · Co-founder & COO at SetuOps",
-  "heroCopy": "I built live travel chat and multi-stop maps for Voyage AI. At SetuOps, I’m building the Flutter app for SetuChat.",
+  "heroCopy": "20+ apps. 3+ years with Flutter.\nI ship to the App Store and Google Play.",
   "location": "Dhaka, Bangladesh",
   "availability": "Available for freelance work and new roles",
   "email": "faiazzhasan@gmail.com",
@@ -12,18 +12,18 @@ export const profile = {
   "whatsapp": "https://wa.me/8801521759545",
   "github": "https://github.com/faiaz5415",
   "linkedin": "https://www.linkedin.com/in/faiazhasan5/",
-  "photo": "/faiaz.png",
-  "photoSquare": "/faiaz.png",
+  "photo": "/faiaz-original.png",
+  "photoSquare": "/faiaz-original.png",
   "cv": {
     "premium": "/Faiaz_Hasan_Resume.pdf"
   },
-  "summary": "Kh Faiaz Hasan is a Flutter AI engineer in Dhaka, Bangladesh and co-founder of SetuOps. Explore his Android and iOS apps, including Proppin and Voyage AI."
+  "summary": "Kh Faiaz Hasan is a Flutter AI engineer in Dhaka, Bangladesh and co-founder of SetuOps. Explore his work in mobile development and AI integration."
 };
 export const about = {
   "paragraphs": [
     "I’m Faiaz, a Flutter developer based in Dhaka. Over the past three years I’ve worked on more than 20 mobile apps, from property management to food recognition.",
-    "On Voyage AI, I connected a streaming conversation to a map so travellers could follow a trip across several stops. For Proppin, I built the property and tenant screens and helped release the app on Android and iOS.",
-    "I co-founded SetuOps, where I plan releases with clients, coordinate web development and write Flutter code for SetuChat."
+    "I work with designers and backend engineers to turn prototypes into apps people can use. I build the screens, connect live data and payments, and take each release through testing and store submission.",
+    "I co-founded SetuOps, where I plan releases with clients, coordinate web development and build our mobile app in Flutter."
   ],
   "highlights": [
     {
@@ -231,7 +231,7 @@ export const experience = [
     "period": "Feb – Sep 2026",
     "points": [
       "I worked with designers and backend engineers to connect Flutter screens to REST APIs and Firebase.",
-      "I built the streaming chat and plotted multi-stop routes on Google Maps for Voyage AI."
+      "I built the streaming chat and plotted multi-stop routes on Google Maps."
     ]
   }
 ];

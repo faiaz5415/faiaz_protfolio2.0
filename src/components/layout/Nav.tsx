@@ -62,7 +62,7 @@ export function Nav({ base = "" }: { base?: string }) {
         }`}
       >
         <Link href={`${base}/#home`} className="group flex items-center gap-2.5" aria-label="Kh Faiaz Hasan, home">
-          <span className="relative block h-10 w-10 shrink-0 overflow-hidden rounded-full bg-accent font-display text-[13px] font-extrabold text-on-accent transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:rotate-[360deg]"><Image src="/faiaz.png" alt="" fill className="object-cover object-top scale-[1.4] origin-[40%_0%]" sizes="40px" /></span>
+          <span className="relative block h-12 w-12 shrink-0 overflow-hidden rounded-full bg-accent font-display text-[13px] font-extrabold text-on-accent transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:rotate-[360deg]"><Image src="/faiaz-original.png" alt="" fill className="object-cover object-top origin-top translate-x-[11%] -translate-y-[22%] scale-[1.58]" sizes="48px" unoptimized /></span>
           <span className="font-display text-[16px] font-semibold tracking-[-0.03em]">Kh Faiaz Hasan</span>
         </Link>
 
