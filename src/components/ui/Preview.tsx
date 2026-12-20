@@ -8,7 +8,7 @@ export function Preview({ src, alt }: { src: string; alt: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
   return <>
     <button type="button" aria-label={"Enlarge " + alt} onClick={() => dialog.current?.showModal()}
-      className="absolute right-3 bottom-3 z-10 grid size-11 cursor-zoom-in place-items-center rounded-full border border-white bg-white/90 text-cyan shadow-sm transition-transform hover:scale-105">
+      className="absolute right-3 bottom-3 z-10 grid size-11 cursor-zoom-in place-items-center rounded-full border border-white bg-white/90 text-blue-800 shadow-sm transition-transform hover:scale-105">
       <Expand size={18} />
     </button>
     <dialog ref={dialog} aria-label={alt} onClick={e => { if (e.target === e.currentTarget) dialog.current?.close(); }}

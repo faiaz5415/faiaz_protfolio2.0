@@ -8,24 +8,8 @@
    ========================================================= */
 
 :root,
-[data-theme="paper"] {
-  --bg: #faf6ec;
-  --bg-2: #eee8dc;
-  --surface: #fffdf8;
-  --fg: #1b2635;
-  --muted: #5c5448;
-  --dim: #675f53;
-  --accent: #0468d7;
-  --accent-text: #045cbf;
-  --on-accent: #ffffff;
-  --accent-2: #008dd5;
-  --accent-3: #41c7ff;
-  --ok: #1d7a54;
-  --err: #c0281e;
-  --stage: #dcd9c7;
-  --shadow: 70 50 25;
-}
-[data-theme="ink"] {
+[data-theme="sky"] {
+  color-scheme: light;
   --bg: #edf6ff;
   --bg-2: #dbeefe;
   --surface: #fafcff;
@@ -41,6 +25,24 @@
   --err: #982327;
   --stage: #d2deca;
   --shadow: 41 60 38;
+}
+[data-theme="neon"] {
+  color-scheme: dark;
+  --bg: #100F0D;
+  --bg-2: #1a1815;
+  --surface: #1d1b17;
+  --fg: #f4efe4;
+  --muted: #c2bbb0;
+  --dim: #aaa396;
+  --accent: #D5F14B;
+  --accent-text: #D5F14B;
+  --on-accent: #100F0D;
+  --accent-2: #ff8b52;
+  --accent-3: #83e6c6;
+  --ok: #83e6c6;
+  --err: #ff9090;
+  --stage: #211e19;
+  --shadow: 0 0 0;
 }
 /* A section that flips to the opposite tone, for rhythm down the page. */
 
@@ -398,3 +400,34 @@ html:not([data-intro]) #home { animation: intro-hero 1s var(--ease-out-expo) 9.3
 @keyframes intro-col { to { transform: translateY(-102%); } }
 @keyframes intro-hello-out { to { opacity: 0; transform: translateY(-14px); visibility: hidden; } }
 @keyframes intro-hero { from { transform: translateY(70px); } }
+
+[data-theme="neon"] .app-stage { background: #22221b; }
+[data-theme="neon"] .app-stage > div[aria-hidden] { opacity: .18; }
+[data-theme="neon"] .certificate-frame { background: #292820; }
+[data-theme="neon"] .bg-blue-50 { background: #30351b; color: #D5F14B; --tw-ring-color: #697533; }
+[data-theme="neon"] .bg-blue-600 { background: #D5F14B; }
+.flutter-cursor { display: none; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html[data-flutter-cursor], html[data-flutter-cursor] body,
+  html[data-flutter-cursor] body *:not(input,textarea,select,dialog,dialog *,[contenteditable],iframe) { cursor: none !important; }
+  [data-flutter-cursor] .flutter-cursor {
+    display: block; position: fixed; top: 0; left: 0; pointer-events: none;
+    z-index: 2147483647; will-change: transform;
+  }
+  .flutter-cursor::before {
+    content: ""; position: absolute; inset: -3px auto auto -3px; width: 6px; height: 6px;
+    background: var(--fg); border: 1px solid var(--bg); border-radius: 50%;
+  }
+  .flutter-cursor svg {
+    filter: drop-shadow(0 0 1px var(--bg)) drop-shadow(0 1px 2px #0004);
+    stroke: var(--bg); stroke-width: .8; stroke-linejoin: round;
+    transform: translate(2px, 2px) rotate(-12deg); transition: transform .22s ease;
+  }
+  .flutter-cursor[data-hover] svg { animation: flutter-lift .85s ease-in-out infinite alternate; }
+  .flutter-cursor[data-hover]::before { box-shadow: 0 0 0 5px color-mix(in srgb,var(--accent) 28%,transparent); }
+  html:active .flutter-cursor svg { scale: .8; }
+}
+@keyframes flutter-lift {
+  from { transform: translate(3px, 3px) rotate(-12deg) scale(1.04); }
+  to { transform: translate(5px, -2px) rotate(9deg) scale(1.17); }
+}

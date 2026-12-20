@@ -18,7 +18,7 @@ export function Certificates() {
         {certificates.map(([id, name, issuer, date], i) => (
           <Reveal key={id} delay={i * 0.08} className={i < 2 ? "h-full md:col-span-3" : "h-full md:col-span-2"}>
             <article className="glass h-full rounded-[28px] p-3">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] bg-gradient-to-br from-sky-100 to-blue-100">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] certificate-frame bg-gradient-to-br from-sky-100 to-blue-100">
                 <Image src={"/"+id+".png"} alt={name} fill className="object-contain p-4" sizes="(max-width: 768px) 95vw, 400px" />
                 <Preview src={"/"+id+".png"} alt={name} />
               </div>

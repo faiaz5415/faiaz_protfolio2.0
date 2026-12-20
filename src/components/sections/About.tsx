@@ -30,7 +30,7 @@ export function About() {
                     <p className="font-display text-[20px] font-semibold tracking-[-0.02em] text-[#ffffff]">{profile.name}</p>
                     <p className="mt-1 flex items-center gap-1.5 text-[13px] text-[#ffffff]/80"><MapPin size={13} /> {profile.location}</p>
                   </div>
-                  <span className="rounded-full bg-white px-3 py-1 text-[12px] font-semibold text-cyan shrink-0">BSc CSE, DIU</span>
+                  <span className="rounded-full bg-ink-800 px-3 py-1 text-[12px] font-semibold text-cyan shrink-0">BSc CSE, DIU</span>
                 </div>
               </div>
             </div>

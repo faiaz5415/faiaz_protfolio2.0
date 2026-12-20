@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 
 export const THEMES = [
-  { id: "paper", label: "Ivory theme", bg: "#faf6ec", dot: "#0468d7" },
-  { id: "ink", label: "Sky theme", bg: "#edf6ff", dot: "#035dc6" },
+  { id: "sky", label: "Sky theme", bg: "#edf6ff", dot: "#035dc6" },
+  { id: "neon", label: "Black and neon theme", bg: "#100F0D", dot: "#D5F14B" },
 ] as const;
 
 type ThemeId = (typeof THEMES)[number]["id"];
@@ -13,6 +13,7 @@ type DocVT = Document & { startViewTransition?: (cb: () => void) => VT };
 
 function apply(id: ThemeId) {
   document.documentElement.dataset.theme = id;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", id === "sky" ? "#edf6ff" : "#100F0D");
   try {
     localStorage.setItem("theme", id);
   } catch {
@@ -21,12 +22,12 @@ function apply(id: ThemeId) {
   window.dispatchEvent(new CustomEvent("themechange"));
 }
 
-/** Two swatches, ivory and sky. Switching wipes the new theme out in a circle from the click. */
+/** Two swatches, sky and neon. Switching wipes the new theme out in a circle from the click. */
 export function ThemeSwitch({ className = "" }: { className?: string }) {
-  const [theme, setTheme] = useState<ThemeId>("paper");
+  const [theme, setTheme] = useState<ThemeId>("sky");
 
   useEffect(() => {
-    const sync = () => setTheme((document.documentElement.dataset.theme as ThemeId) || "paper");
+    const sync = () => setTheme((document.documentElement.dataset.theme as ThemeId) || "sky");
     sync();
     window.addEventListener("themechange", sync);
     return () => window.removeEventListener("themechange", sync);

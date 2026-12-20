@@ -1,3 +1,4 @@
+import { FlutterCursor } from "@/components/ui/FlutterCursor";
 import { Intro } from "@/components/layout/Intro";
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
@@ -32,10 +33,10 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = { themeColor: "#faf6ec" };
+export const viewport: Viewport = { themeColor: "#edf6ff" };
 
 // Runs before paint so a saved theme never flashes the default one.
-const themeBoot = `try{var t=localStorage.getItem("theme");if(t==="paper"||t==="ink")document.documentElement.dataset.theme=t;if(location.pathname!=="/"||location.hash||sessionStorage.getItem("intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.dataset.intro="skip"}catch(e){}`;
+const themeBoot = `try{var t=localStorage.getItem("theme");if(t==="sky"||t==="neon")document.documentElement.dataset.theme=t;if(t==="neon")document.querySelector('meta[name="theme-color"]')?.setAttribute("content","#100F0D");if(location.pathname!=="/"||location.hash||sessionStorage.getItem("intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.dataset.intro="skip"}catch(e){}`;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -53,12 +54,13 @@ const jsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="paper" suppressHydrationWarning className={`${body.variable} ${display.variable}`}>
+    <html lang="en" data-theme="sky" suppressHydrationWarning className={`${body.variable} ${display.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
       </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <FlutterCursor />
         <Intro />
         {children}
       </body>
