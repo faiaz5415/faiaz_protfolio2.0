@@ -22,9 +22,9 @@ export function About() {
                   alt="Kh Faiaz Hasan"
                   fill
                   sizes="(max-width: 1024px) 90vw, 440px"
-                  className="object-cover object-top origin-top scale-[1.13] -translate-y-[13%] [mask-image:linear-gradient(to_bottom,#000_80%,transparent)] [transform:translate3d(calc(var(--tx,0)*10px),calc(var(--ty,0)*6px),0)] transition-transform duration-300"
+                  className="object-cover object-[50%_45%]"
                 />
-                <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#000000]/75 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#000000]/90 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-3">
                   <div>
                     <p className="font-display text-[20px] font-semibold tracking-[-0.02em] text-[#ffffff]">{profile.name}</p>

@@ -84,10 +84,9 @@ export function Hero() {
                   <Image
                     src={profile.photo}
                     alt="Portrait of Kh Faiaz Hasan, Flutter developer"
-                    fill
+                    width={1280} height={1920}
                     priority unoptimized
-                    sizes="(max-width: 1024px) 60vw, 300px"
-                    className="origin-top translate-x-[7%] -translate-y-[15%] scale-[1.19] object-cover object-top"
+                    className="absolute max-w-none h-auto w-[123%] left-[-5%] top-[-13%]"
                   />
                 </div>
               </div>
