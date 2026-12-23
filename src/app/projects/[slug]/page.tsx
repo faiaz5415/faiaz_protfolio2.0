@@ -1,3 +1,4 @@
+import STEMRN from "@/components/stemrn/STEMRN";
 import Ojais from "@/components/ojais/Ojais";
 import Proppin from "@/components/proppin/Proppin";
 import Voyage from "@/components/voyage/Voyage";
@@ -43,6 +44,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   if (p.slug === "voyage-ai") return <Voyage />;
   if (p.slug === "proppin") return <Proppin />;
   if (p.slug === "ojais") return <Ojais />;
+  if (p.slug === "stemrn") return <STEMRN />;
   const idx = caseStudies.findIndex((x) => x.slug === p.slug);
   const next = caseStudies[(idx + 1) % caseStudies.length];
 
