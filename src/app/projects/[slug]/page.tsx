@@ -1,3 +1,4 @@
+import Proppin from "@/components/proppin/Proppin";
 import Voyage from "@/components/voyage/Voyage";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -39,6 +40,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const p = find((await params).slug);
   if (!p) notFound();
   if (p.slug === "voyage-ai") return <Voyage />;
+  if (p.slug === "proppin") return <Proppin />;
   const idx = caseStudies.findIndex((x) => x.slug === p.slug);
   const next = caseStudies[(idx + 1) % caseStudies.length];
 
