@@ -1,3 +1,4 @@
+import MobileStudy from "@/components/MobileStudy";
 import STEMRN from "@/components/stemrn/STEMRN";
 import Ojais from "@/components/ojais/Ojais";
 import Proppin from "@/components/proppin/Proppin";
@@ -45,6 +46,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   if (p.slug === "proppin") return <Proppin />;
   if (p.slug === "ojais") return <Ojais />;
   if (p.slug === "stemrn") return <STEMRN />;
+  if (p.slug === "jaysea-ai" || p.slug === "kind-pack") return <MobileStudy project={p} />;
   const idx = caseStudies.findIndex((x) => x.slug === p.slug);
   const next = caseStudies[(idx + 1) % caseStudies.length];
 

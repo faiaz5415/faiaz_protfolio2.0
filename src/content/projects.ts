@@ -140,10 +140,10 @@ export const projects: Project[] = [
   {
     "name": "Jaysea AI",
     "slug": "jaysea-ai",
-    "tagline": "Chat with custom identities and boundaries",
+    "tagline": "See what shapes an AI reply",
     "category": "Conversational AI",
-    "description": "People can set an identity and boundaries to shape the tone of a conversation.",
-    "role": "I built the assistant interface around custom identities and conversation boundaries, refining the interaction through client feedback.",
+    "description": "Create personal agents with separate memories and inspect the six parts of each prompt.",
+    "role": "I built the Flutter app for streaming chat, agent identity, memory, prompt inspection and uploads.",
     "tech": [
       "Flutter",
       "GetX",
@@ -164,10 +164,10 @@ export const projects: Project[] = [
   {
     "name": "Kind Pack",
     "slug": "kind-pack",
-    "tagline": "Enterprise operations",
-    "category": "Enterprise",
-    "description": "This platform combines enterprise roles and commerce.",
-    "role": "I’m working on Flutter screens for commerce and role-based operations within one app.",
+    "tagline": "Household essentials that support schools",
+    "category": "Subscriptions",
+    "description": "Seven roles connect recurring deliveries of bamboo tissue and eco cleaning products with school fundraising.",
+    "role": "As the sole Flutter developer, I built the mobile app across all seven roles.",
     "tech": [
       "Flutter",
       "Firebase Auth",
