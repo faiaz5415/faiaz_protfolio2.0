@@ -15,7 +15,7 @@ export const profile = {
   "photo": "/faiaz-portrait.jpg",
   "photoSquare": "/faiaz-portrait.jpg",
   "cv": {
-    "premium": "/Faiaz_Hasan_Resume.pdf"
+    "premium": "/Faiaz_Hasan_Resume.pdf?v=cb2078360c0f"
   },
   "summary": "Kh Faiaz Hasan is a Flutter AI engineer in Dhaka, Bangladesh and co-founder of SetuOps. Explore his work in mobile development and AI integration."
 };
